@@ -470,3 +470,6 @@ $(call inherit-product, vendor/oneplus/dolby/config.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/oneplus/benz/benz-vendor.mk)
+
+# Workaround for GoogleDialer uses-library dexpreopt check
+PRODUCT_BROKEN_VERIFY_USES_LIBRARIES := true
