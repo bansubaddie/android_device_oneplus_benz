@@ -473,3 +473,6 @@ $(call inherit-product, vendor/oneplus/benz/benz-vendor.mk)
 
 # Workaround for GoogleDialer uses-library dexpreopt check
 PRODUCT_BROKEN_VERIFY_USES_LIBRARIES := true
+
+# BCR (Basic Call Recorder)
+$(call inherit-product, vendor/bcr/bcr.mk)
