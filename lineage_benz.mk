@@ -24,7 +24,13 @@ PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
 # GMS
 WITH_GMS := true
-TARGET_USES_MINI_GAPPS := true
+WITH_GMS_COMMS_SUITE := false
+
+# Communication apps
+PRODUCT_PACKAGES += \
+    Dialer \
+    Contacts \
+    messaging
 
 # Features
 TARGET_FACE_UNLOCK_SUPPORTED := true
