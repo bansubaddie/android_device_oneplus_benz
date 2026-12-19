@@ -10,11 +10,6 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from benz device
 $(call inherit-product, device/oneplus/benz/device.mk)
 
-
-# GMS
-WITH_GMS := true
-WITH_GMS_COMMS_SUITE := false
-
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
@@ -25,14 +20,6 @@ PRODUCT_BRAND := OnePlus
 PRODUCT_MODEL := CPH2613
 
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
-
-
-
-# Communication apps
-PRODUCT_PACKAGES += \
-    Dialer \
-    Contacts \
-    messaging
 
 # Features
 TARGET_FACE_UNLOCK_SUPPORTED := true
