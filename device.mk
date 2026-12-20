@@ -114,7 +114,9 @@ PRODUCT_PACKAGES += \
 
 # Camera
 TARGET_BUILD_DEVICE_AS_WEBCAM := true
-$(call inherit-product, vendor/oplus/camera/benz/opluscamera.mk)
+
+# OPlus Camera - temporarily disabled
+# $(call inherit-product, vendor/oplus/camera/benz/opluscamera.mk)
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.camera.concurrent.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.concurrent.xml \
