@@ -114,7 +114,7 @@ PRODUCT_PACKAGES += \
 
 # Camera
 TARGET_BUILD_DEVICE_AS_WEBCAM := true
-$(call inherit-product-if-exists, vendor/oplus/camera/benz/opluscamera.mk)
+$(call inherit-product, vendor/oplus/camera/benz/opluscamera.mk)
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.camera.concurrent.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.concurrent.xml \
