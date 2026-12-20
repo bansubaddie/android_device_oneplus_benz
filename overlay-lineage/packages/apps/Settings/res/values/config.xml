@@ -14,4 +14,6 @@
     <!-- Whether the face HAL supports the require attention feature -->
     <bool name="config_face_attention_supported">false</bool>
 
+    <string name="derpfest_maintainer">bansubaddie</string>
+
 </resources>
