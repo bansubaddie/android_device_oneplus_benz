@@ -13,6 +13,9 @@ $(call inherit-product, device/oneplus/benz/device.mk)
 # Disable Accord
 TARGET_INCLUDE_ACCORD := false
 
+# Use AOSP Dialer and Messaging
+WITH_GMS_COMMS_SUITE := false
+
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
