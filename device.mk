@@ -117,6 +117,14 @@ TARGET_BUILD_DEVICE_AS_WEBCAM := true
 # OPlus Camera
 $(call inherit-product, vendor/oplus/camera/benz/opluscamera.mk)
 
+# Optional stock benz SR models for 10x testing. Install only a complete pair.
+ifneq ($(wildcard device/oneplus/benz/camera/sr-models/*.bin),)
+ifneq ($(words $(wildcard device/oneplus/benz/camera/sr-models/sr_models.bin device/oneplus/benz/camera/sr-models/sr_ref_models.bin)),2)
+$(error Incomplete benz SR model pair. Run camera/sr-models/import.sh with the matching stock ODM directory)
+endif
+PRODUCT_PACKAGES += benz_sr_models.bin benz_sr_ref_models.bin
+endif
+
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.camera.concurrent.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.concurrent.xml \
     frameworks/native/data/etc/android.hardware.camera.flash-autofocus.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.camera.flash-autofocus.xml \
