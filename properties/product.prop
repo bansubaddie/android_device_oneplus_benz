@@ -7,6 +7,7 @@ ro.af.client_heap_size_kbyte=7168
 
 # Bluetooth
 bluetooth.device_id.vendor_id=0x001D
+persist.bluetooth.disableinbandringing=true
 
 # Device name
 ro.product.marketname=OnePlus Nord CE4
